@@ -1,0 +1,45 @@
+{
+  "appName": "typing-svg",
+  "appId": "com.app.typing.svg",
+  "versionName": "1.0",
+  "versionCode": null,
+  "source": "url",
+  "url": "https://alostoura-official.github.io/ALOSTOURA-Typing-SVG/",
+  "orientation": "auto",
+  "fullscreen": true,
+  "keepScreenOn": true,
+  "desktopMode": true,
+  "allowMixedContent": true,
+  "backgroundColor": "#ffffff",
+  "splashColor": "#ffffff",
+  "splashSeconds": 1,
+  "cacheMode": "default",
+  "bridge": true,
+  "downloads": true,
+  "pullToRefresh": true,
+  "ads": {
+    "enabled": false,
+    "testMode": true,
+    "appId": "",
+    "bannerId": "",
+    "bannerPosition": "bottom",
+    "interstitialId": "",
+    "interstitialMode": "none",
+    "interstitialEvery": 3,
+    "rewardedId": ""
+  },
+  "deepLinkScheme": "",
+  "permissions": [
+    "camera",
+    "microphone",
+    "location",
+    "vibration"
+  ],
+  "outputs": {
+    "apk": true,
+    "aab": true,
+    "project": true
+  },
+  "pwa": true,
+  "urlEmbed": false
+}
